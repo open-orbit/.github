@@ -1,4 +1,4 @@
-![ORBIT — a common language for digital twins in the built environment](https://raw.githubusercontent.com/open-orbit/orbit/main/docs/figures/orbit-hero.svg)
+<p align="center"><img src="https://raw.githubusercontent.com/open-orbit/orbit/main/docs/brand/orbit-logo.png" width="420" alt="Open ORBIT logo"></p>
 
 # Open ORBIT
 
@@ -11,6 +11,8 @@ ORBIT connects existing standards and tools, beginning with construction executi
 | --- | --- |
 | [ORBIT specification](https://github.com/open-orbit/orbit) | Core, modules, profiles, validation and conformance |
 | [ORBIT Registry](https://github.com/open-orbit/orbit-registry) | Standards, technologies, publications and assessments |
+| [ORBIT Validator](https://github.com/open-orbit/orbit-validator) | Installable Staging Exchange conformance checks |
+| [Specification releases](https://github.com/open-orbit/orbit/releases) | Versioned exchange profiles and conformance fixtures |
 | [Roadmap and milestones](https://github.com/open-orbit/orbit/blob/main/ROADMAP.md) | Completed work, next tasks and review decisions |
 | [Agent navigation](https://github.com/open-orbit/orbit/blob/main/ecosystem.json) | Machine-readable ownership and compatibility |
 | [Contribute](https://github.com/open-orbit/orbit/blob/main/CONTRIBUTING.md) | How to propose and test a change |
