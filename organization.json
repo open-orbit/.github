@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "organization": "https://github.com/open-orbit",
+  "repository": "https://github.com/open-orbit/.github",
+  "canonicalEcosystem": "https://github.com/open-orbit/orbit/blob/main/ecosystem.json",
+  "supportedSpecificationVersions": [],
+  "entryPoints": {
+    "readme": "README.md",
+    "profile": "profile/README.md",
+    "instructions": "AGENTS.md",
+    "readingList": "llms.txt"
+  },
+  "validationCommand": "python3 tools/check.py"
+}

@@ -1,0 +1,7 @@
+# Open ORBIT
+
+> GitHub organization profile for ORBIT.
+
+- [Profile](profile/README.md): Public navigation
+- [Manifest](organization.json): Discovery and canonical ecosystem link
+- [Agent guide](AGENTS.md): Maintenance and validation
