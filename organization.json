@@ -8,7 +8,8 @@
     "readme": "README.md",
     "profile": "profile/README.md",
     "instructions": "AGENTS.md",
-    "readingList": "llms.txt"
+    "readingList": "llms.txt",
+    "contributing": "CONTRIBUTING.md"
   },
   "validationCommand": "python3 tools/check.py"
 }
