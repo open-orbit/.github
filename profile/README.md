@@ -1,23 +1,24 @@
-<p align="center"><img src="https://raw.githubusercontent.com/open-orbit/orbit/main/docs/brand/orbit-logo.png" width="420" alt="Open ORBIT logo"></p>
+<img src="https://raw.githubusercontent.com/open-orbit/orbit/main/docs/brand/orbit-logo.png" width="96" alt="Open ORBIT logo">
 
 # Open ORBIT
 
-An open, vendor-neutral interoperability specification for the built environment.
-ORBIT connects existing standards and tools, beginning with construction execution planning.
+An open specification for exchanging construction digital twin data. The
+first released profile links a model object to its location and the schedule
+activity that uses it.
 
-[![Implementation milestone progress](https://raw.githubusercontent.com/open-orbit/orbit/main/docs/figures/progress.svg)](https://github.com/open-orbit/orbit#implementation-progress)
+[Documentation](https://open-orbit.github.io/) ·
+[Specification](https://github.com/open-orbit/orbit) ·
+[Standards Registry](https://github.com/open-orbit/orbit-registry) ·
+[Research and replication](https://open-orbit.github.io/research/)
 
 | Start here | What you will find |
 | --- | --- |
-| [Documentation website](https://open-orbit.github.io/) | Specification, implementation guides and the public research package |
-| [ORBIT specification](https://github.com/open-orbit/orbit) | Core, modules, profiles, validation and conformance |
-| [ORBIT Registry](https://github.com/open-orbit/orbit-registry) | Standards, technologies, publications and assessments |
-| [ORBIT Validator](https://github.com/open-orbit/orbit-validator) | Installable Staging Exchange conformance checks |
-| [Specification releases](https://github.com/open-orbit/orbit/releases) | Versioned exchange profiles and conformance fixtures |
-| [Roadmap and milestones](https://github.com/open-orbit/orbit/blob/main/ROADMAP.md) | Completed work, next tasks and review decisions |
-| [Reference implementations](https://github.com/open-orbit/orbit/blob/main/docs/reference-implementations.md) | Python and TypeScript SDKs, adapters, Cesium viewer and examples |
-| [Agent integration](https://github.com/open-orbit/orbit/blob/main/agent/README.md) | Tool discovery, constraint analysis and local MCP proposals |
-| [Agent navigation](https://github.com/open-orbit/orbit/blob/main/ecosystem.json) | Machine-readable ownership and compatibility |
-| [Contribute](https://github.com/open-orbit/orbit/blob/main/CONTRIBUTING.md) | How to propose and test a change |
+| [Staging Exchange 0.1.0](https://github.com/open-orbit/orbit/releases/tag/v0.1.0) | The accepted profile, schema and samples. |
+| [Composed Twin 0.2.0-draft.1](https://github.com/open-orbit/orbit/releases/tag/v0.2.0-draft.1) | Draft specification and reproducible research package. |
+| [Tools and examples](https://open-orbit.github.io/tools/) | Validator, SDKs, adapters and viewer. |
 
-[![ORBIT repository architecture](https://raw.githubusercontent.com/open-orbit/orbit/main/docs/figures/orbit-repository-overview.svg)](https://github.com/open-orbit/orbit/blob/main/docs/organization.md)
+[![Project milestones](https://raw.githubusercontent.com/open-orbit/orbit/main/docs/figures/progress.svg)](https://github.com/open-orbit/orbit#project-progress)
+
+[Roadmap](https://github.com/open-orbit/orbit/blob/main/ROADMAP.md) ·
+[Contribute](https://github.com/open-orbit/orbit/blob/main/CONTRIBUTING.md) ·
+[Repository index](https://github.com/open-orbit/orbit/blob/main/ecosystem.json)
